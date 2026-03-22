@@ -1,5 +1,5 @@
 # Title (TBD...)
-Repository about my internship and thesis work of my Bachelor's Degree
+Repository about my internship and thesis work of my Bachelor's Degree. Currently on HIATUS
 
 
 ## 📝 Requirements (TBD...)
